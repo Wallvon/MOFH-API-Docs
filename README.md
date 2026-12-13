@@ -1,6 +1,6 @@
 # MyOwnFreeHost API Documentation
 
-<img width="2400" height="1260" alt="og" src="https://github.com/user-attachments/assets/39793f20-53d5-4da4-825b-92c03339d25e" />
+<img width="2400" height="1260" alt="og" src="/public/images/og.png" />
 
 ### (Unofficial) API documentation for the MyOwnFreeHost hosting platform.
 
