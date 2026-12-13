@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       "next-mdx-import-source-file": "./mdx-components.tsx",
     },
   },
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 };
 
 const withNextra = nextra({
